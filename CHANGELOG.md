@@ -1,5 +1,9 @@
 # Jurnal de modificări — Horizons. Beyond Limits
 
+## Nelansat
+
+- Nou: secțiunea „Anul cosmic” — evenimentele din trecut proiectate într-un an calendaristic (1 ianuarie = Big Bang, 31 decembrie 23:59:59 = prezent), în 8 limbi, calculată local din aceleași evenimente ca Cronologia comparativă; test nou `tests/cosmic-year.test.mjs`. Versiunea aplicației nu s-a schimbat (decizia de lansare e a autorului).
+
 ## 2.3.3 — 2026-11-20
 
 - fff-kit 1.8.1: când `localStorage`/`sessionStorage` aruncă sau lipsesc (cookie-uri și date de site blocate, WebView fără stocare, `<iframe sandbox>`), kitul pune în loc o stocare în memorie, iar pagina pornește în loc să se oprească; datele nu se păstrează după închiderea paginii
