@@ -75,7 +75,7 @@ Descarregue `index.html` e abra-o num navegador; não precisa de internet. As im
 
 ## Licença
 
-MIT — consulte o ficheiro `LICENSE`. © 2026 Alexandru-Ionuț Chiuță (Alexio). Eventuais bibliotecas de terceiros incluídas no ficheiro mantêm as suas próprias licenças.
+Apache-2.0 — consulte o ficheiro `LICENSE`. © 2026 Alexandru-Ionuț Chiuță (Alexio). Eventuais bibliotecas de terceiros incluídas no ficheiro mantêm as suas próprias licenças.
 
 ## Autor
 

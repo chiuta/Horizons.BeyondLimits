@@ -79,7 +79,7 @@ Download `index.html` and open it in a browser; it needs no internet. The `og-im
 
 ## License
 
-MIT — see the `LICENSE` file. © 2026 Alexandru-Ionuț Chiuță (Alexio). Any third-party libraries included in the file keep their own licenses.
+Apache-2.0 — see the `LICENSE` file. © 2026 Alexandru-Ionuț Chiuță (Alexio). Any third-party libraries included in the file keep their own licenses.
 
 ## Author
 

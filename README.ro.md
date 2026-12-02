@@ -81,7 +81,7 @@ Descarcă `index.html` și deschide-l în browser; nu necesită internet. Imagin
 
 ## Licență
 
-MIT — vezi fișierul `LICENSE`. © 2026 Alexandru-Ionuț Chiuță (Alexio). Eventualele biblioteci terțe incluse în fișier își păstrează licențele proprii.
+Apache-2.0 — vezi fișierul `LICENSE`. © 2026 Alexandru-Ionuț Chiuță (Alexio). Eventualele biblioteci terțe incluse în fișier își păstrează licențele proprii.
 
 ## Autor
 

@@ -75,7 +75,7 @@ Téléchargez `index.html` et ouvrez-le dans un navigateur ; aucune connexion In
 
 ## Licence
 
-MIT — voir le fichier `LICENSE`. © 2026 Alexandru-Ionuț Chiuță (Alexio). Les éventuelles bibliothèques tierces incluses dans le fichier conservent leurs propres licences.
+Apache-2.0 — voir le fichier `LICENSE`. © 2026 Alexandru-Ionuț Chiuță (Alexio). Les éventuelles bibliothèques tierces incluses dans le fichier conservent leurs propres licences.
 
 ## Auteur
 

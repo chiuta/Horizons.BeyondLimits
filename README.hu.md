@@ -75,7 +75,7 @@ Töltsd le az `index.html` fájlt, és nyisd meg egy böngészőben; nincs szük
 
 ## Licenc
 
-MIT — lásd a `LICENSE` fájlt. © 2026 Alexandru-Ionuț Chiuță (Alexio). A fájlba esetleg beépített harmadik féltől származó könyvtárak megtartják saját licencüket.
+Apache-2.0 — lásd a `LICENSE` fájlt. © 2026 Alexandru-Ionuț Chiuță (Alexio). A fájlba esetleg beépített harmadik féltől származó könyvtárak megtartják saját licencüket.
 
 ## Szerző
 
