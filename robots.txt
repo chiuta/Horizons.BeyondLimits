@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://horizons-beyondlimits.chiuta.ro/sitemap.xml
