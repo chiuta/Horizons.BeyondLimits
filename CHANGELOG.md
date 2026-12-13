@@ -1,5 +1,10 @@
 # Jurnal de modificări — Horizons. Beyond Limits
 
+## Neversionat — 2026-12 (îmbunătățiri)
+
+- Cronologie comparativă, tastatură: Home/End (capetele axei), PageUp/PageDown (salt de 25%) și 0 (resetare zoom și poziție), pe lângă +/−/săgeți; glisoarele Zoom și Poziție au `aria-valuetext` (procent) pentru cititoare de ecran.
+- Teste: `tests/cmp-keyboard.test.mjs`.
+
 ## 2.3.4 — 2026-11-30
 
 fff-kit 1.8.2 + fff-texturi 1.2.0: bara de distribuire strânsă implicit pe orice ecran; «Buy Me a Coffee» apare după câteva minute de utilizare activă, fără să acopere alte elemente; contrast garantat (WCAG) pentru textul de pe texturile fractale.

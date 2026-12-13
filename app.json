@@ -16,8 +16,8 @@
     "BroadcastChannel"
   ],
   "storageKeys": [],
-  "sizeBytes": 1639688,
-  "sha256": "0ea826a75567537ce04cfee0b52170e7fd66ec56a4623f25d7d3abc6c4f15274",
+  "sizeBytes": 1640227,
+  "sha256": "7da0fcf288702ca03ff8b32e9e08cbbdbfaa32122414d6186d39e8baac30680c",
   "csp": {
     "present": true,
     "directives": {
@@ -70,7 +70,7 @@
     ]
   },
   "kit": {
-    "version": "1.8.2",
+    "version": "1.8.3",
     "modules": [
       "core",
       "store",

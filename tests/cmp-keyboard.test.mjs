@@ -1,0 +1,26 @@
+// 2026-12: tastatură pe cronologia comparativă (Home/End/PageUp/PageDown/0) și aria-valuetext pe glisoare.
+import {createRequire} from 'module'; import path from 'node:path'; import {fileURLToPath} from 'node:url';
+const require = createRequire(process.env.PW_ROOT || import.meta.url); const {chromium} = require('playwright');
+const FILE = 'file://' + path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'index.html');
+let ok = 0, bad = 0; const t = (n, c, x) => { if (c) { ok++; console.log('  ok  ', n); } else { bad++; console.log('  FAIL', n, x ?? ''); } };
+const b = await chromium.launch({executablePath: process.env.CHROMIUM_PATH || undefined, args: ['--no-sandbox']});
+const p = await b.newPage({viewport: {width: 1280, height: 900}}); const errs = [];
+p.on('pageerror', e => errs.push(e.message));
+await p.goto(FILE + '#en'); await p.waitForTimeout(3600);
+await p.evaluate(() => document.getElementById('cmp-svg').scrollIntoView());
+await p.focus('#cmp-svg');
+const pos = () => p.evaluate(() => +document.getElementById('cmp-pos').value);
+const zoom = () => p.evaluate(() => +document.getElementById('cmp-zoom').value);
+await p.keyboard.press('+'); await p.keyboard.press('+');
+t('zoom cu +', (await zoom()) === 20, await zoom());
+t('aria-valuetext zoom', (await p.getAttribute('#cmp-zoom', 'aria-valuetext')) === '20 %');
+await p.keyboard.press('End'); const e1 = await pos();
+await p.keyboard.press('Home'); const h1 = await pos();
+t('Home/End duc la capete diferite (0 și 1000)', [e1, h1].sort((a, c) => a - c).join() === '0,1000', [e1, h1]);
+await p.keyboard.press('PageDown'); const a = await pos(); await p.keyboard.press('PageDown'); const c2 = await pos();
+t('PageDown mută poziția', a !== h1 && c2 !== a, [h1, a, c2]);
+t('aria-valuetext poziție', (await p.getAttribute('#cmp-pos', 'aria-valuetext')) === Math.round(c2 / 10) + ' %');
+await p.keyboard.press('0');
+t('0 resetează zoom și poziție', (await zoom()) === 0 && (await pos()) === 0);
+t('fără erori de pagină', errs.length === 0, errs);
+await b.close(); console.log(`\n${ok} reușite, ${bad} eșuate`); process.exit(bad ? 1 : 0);
