@@ -16,8 +16,8 @@
     "BroadcastChannel"
   ],
   "storageKeys": [],
-  "sizeBytes": 1639688,
-  "sha256": "0ea826a75567537ce04cfee0b52170e7fd66ec56a4623f25d7d3abc6c4f15274",
+  "sizeBytes": 1669279,
+  "sha256": "6a6d5758bd58bd64c76ccdfa6b4ecd08de1d9ccfdb162dda629682452d6354e4",
   "csp": {
     "present": true,
     "directives": {
@@ -61,6 +61,7 @@
       "share",
       "ux",
       "label",
+      "quality",
       "bundle",
       "qr",
       "p2p",
@@ -70,7 +71,7 @@
     ]
   },
   "kit": {
-    "version": "1.8.2",
+    "version": "1.8.3",
     "modules": [
       "core",
       "store",
@@ -81,6 +82,7 @@
       "share",
       "ux",
       "label",
+      "quality",
       "bundle",
       "qr",
       "p2p",
@@ -95,5 +97,16 @@
       "rule": "i18n-parity",
       "reason": "wAgo e o cheie opțională (forma flexionată «vor … Jahren» / «… évvel») doar pentru de și hu; celelalte limbi cad pe w/wu în cod (L.wAgo ? … : …)."
     }
-  ]
+  ],
+  "quality": {
+    "scores": {
+      "perf": 42,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 92
+    },
+    "date": "2026-12-18",
+    "tool": "Lighthouse 12.8.2",
+    "note": "emulare mobil, rețea 4G încetinită, server local fără compresie"
+  }
 }

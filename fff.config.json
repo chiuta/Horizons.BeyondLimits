@@ -1,1 +1,19 @@
-{"exceptions":[{"rule":"i18n-parity","reason":"wAgo e o cheie opțională (forma flexionată «vor … Jahren» / «… évvel») doar pentru de și hu; celelalte limbi cad pe w/wu în cod (L.wAgo ? … : …)."}]}
+{
+ "exceptions": [
+  {
+   "rule": "i18n-parity",
+   "reason": "wAgo e o cheie opțională (forma flexionată «vor … Jahren» / «… évvel») doar pentru de și hu; celelalte limbi cad pe w/wu în cod (L.wAgo ? … : …)."
+  }
+ ],
+ "quality": {
+  "scores": {
+   "perf": 42,
+   "a11y": 100,
+   "bp": 100,
+   "seo": 92
+  },
+  "date": "2026-12-18",
+  "tool": "Lighthouse 12.8.2",
+  "note": "emulare mobil, rețea 4G încetinită, server local fără compresie"
+ }
+}
