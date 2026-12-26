@@ -2,8 +2,8 @@
   "schema": 1,
   "slug": "horizons-beyondlimits",
   "name": "Horizons. Beyond Limits",
-  "version": "2.3.4",
-  "updated": "2026-11-30",
+  "version": "2.4.0",
+  "updated": "2026-12-26",
   "description": "A map of time from the Big Bang to its very end — 91 events, 8 domains, 12 eras, alternate branches, a 2D/3D time spiral, and speculative scenarios about the universe and life beyond Earth. Free, offline, single-file, no tracking.",
   "egress": [],
   "permissions": [
@@ -16,8 +16,8 @@
     "BroadcastChannel"
   ],
   "storageKeys": [],
-  "sizeBytes": 1679648,
-  "sha256": "2c002882460e92fe8f7c5656e8c763cb9f4f2ee73a79e5c1f7c318ecd3e28040",
+  "sizeBytes": 1680327,
+  "sha256": "bfd7381282ffd83d0d61d6ab96dc3dc2d3b23929fd7a859ff23e749751a4e053",
   "csp": {
     "present": true,
     "directives": {
